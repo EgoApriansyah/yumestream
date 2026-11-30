@@ -36,6 +36,7 @@ dependencies:
 
   # Icons
   iconsax_plus: ^1.0.0
+  cupertino_icons: ^1.0.8
 
   # UI Effects
   shimmer: ^3.0.0
